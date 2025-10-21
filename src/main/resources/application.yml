@@ -1,0 +1,13 @@
+
+server:
+  port: 8083
+
+mibanco:
+  soporte-url: http://localhost:8082/api/v1/tipo-cambio
+  gorest-base: https://gorest.co.in/public/v2/users
+
+jwt:
+  secret: my-very-secret-key-which-is-very-long-change-in-prod
+  expiration-ms: 3600000
+
+logging.level.root: DEBUG
